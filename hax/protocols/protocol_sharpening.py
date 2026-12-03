@@ -93,7 +93,7 @@ class JaxProtGaussianSharpening(ProtAnalysis3D, ProtFlexBase):
                             'with the risk of overfitting and creating unreal protein signal. Default value is a good starting point while '
                             'staying within an acceptable range [0.2, 0.8].')
 
-        form.addParam('maxIterations', params.IntParam, default=20000,
+        form.addParam('maxIterations', params.IntParam, default=5000,
                        label='Maximum number of iterations in fitting',
                        help='This specific number will give you the maximum length of the total gaussian fitting optimization. The greater the value, '
                             'the greater the convergence but accounting for the risk of overfitting. A proper number for good convergence would be '
